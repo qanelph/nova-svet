@@ -1,5 +1,5 @@
 import { motion } from "framer-motion"
-import { ChevronRight, Check, Paperclip, Globe, Lightbulb } from "lucide-react"
+import Icon from "@/components/ui/icon"
 
 const agents = [
   { name: "Cursor", isAgent: true, selected: true, icon: "◇" },
@@ -12,14 +12,7 @@ const agents = [
 
 export function AISection() {
   return (
-    <div className="relative z-20 py-40" style={{ backgroundColor: "#09090B" }}>
-      <div
-        className="absolute top-0 left-0 right-0 pointer-events-none"
-        style={{
-          height: "20%",
-          background: "linear-gradient(to bottom, rgba(255,255,255,0.05) 0%, transparent 100%)",
-        }}
-      />
+    <div className="relative z-20 py-40" style={{ backgroundColor: "#f5f5f7" }}>
       <div className="w-full flex justify-center px-6">
         <div className="w-full max-w-5xl">
           {/* Section label */}
@@ -31,8 +24,8 @@ export function AISection() {
             className="flex items-center gap-2 mb-6"
           >
             <div className="w-2 h-2 rounded-full bg-blue-500" />
-            <span className="text-zinc-400 text-sm">Искусственный интеллект</span>
-            <ChevronRight className="w-4 h-4 text-zinc-500" />
+            <span className="text-[#424245] text-sm">Искусственный интеллект</span>
+            <Icon name="ChevronRight" size={16} className="text-[#6e6e73]" />
           </motion.div>
 
           {/* Heading */}
@@ -41,7 +34,7 @@ export function AISection() {
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
             transition={{ duration: 0.6, delay: 0.1 }}
-            className="text-3xl sm:text-4xl md:text-5xl lg:text-[56px] text-white max-w-3xl mb-8"
+            className="text-3xl sm:text-4xl md:text-5xl lg:text-[56px] text-[#1d1d1f] max-w-3xl mb-8"
             style={{
               letterSpacing: "-0.0325em",
               fontVariationSettings: '"opsz" 28',
@@ -58,9 +51,9 @@ export function AISection() {
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
             transition={{ duration: 0.6, delay: 0.2 }}
-            className="text-zinc-400 max-w-md mb-8"
+            className="text-[#424245] max-w-md mb-8"
           >
-            <span className="text-white font-medium">Orbit для агентов.</span> Выбирайте из множества ИИ-агентов и
+            <span className="text-[#1d1d1f] font-medium">Orbit для агентов.</span> Выбирайте из множества ИИ-агентов и
             делегируйте задачи: от генерации кода до других технических задач.
           </motion.p>
 
@@ -70,10 +63,10 @@ export function AISection() {
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
             transition={{ duration: 0.6, delay: 0.3 }}
-            className="px-5 py-2.5 bg-zinc-800 text-zinc-300 rounded-lg border border-zinc-700 hover:bg-zinc-700 transition-colors text-sm flex items-center gap-2 mb-16"
+            className="px-5 py-2.5 bg-white text-[#1d1d1f] rounded-full border border-black/20 hover:bg-[#f5f5f7] transition-colors text-sm flex items-center gap-2 mb-16"
           >
             Подробнее
-            <ChevronRight className="w-4 h-4" />
+            <Icon name="ChevronRight" size={16} />
           </motion.button>
 
           {/* Agent dropdown mockup */}
@@ -105,8 +98,8 @@ export function AISection() {
                 {/* Glass overlay effect */}
                 <div
                   style={{
-                    border: "1px solid rgba(66, 66, 66, 0.5)",
-                    background: "linear-gradient(rgba(255, 255, 255, 0.1) 40%, rgba(8, 9, 10, 0.1) 100%)",
+                    border: "1px solid rgba(0,0,0,0.08)",
+                    background: "linear-gradient(rgba(255,255,255,0.6) 40%, rgba(245,245,247,0.2) 100%)",
                     borderRadius: "8px",
                     position: "absolute",
                     top: 0,
@@ -114,7 +107,7 @@ export function AISection() {
                     left: 0,
                     right: 0,
                     boxShadow:
-                      "inset 0 1.503px 5.261px rgba(255, 255, 255, 0.04), inset 0 -0.752px 0.752px rgba(255, 255, 255, 0.1)",
+                      "inset 0 1.5px 5px rgba(255,255,255,0.5), inset 0 -0.75px 0.75px rgba(255,255,255,0.3)",
                     pointerEvents: "none",
                     zIndex: 10,
                   }}
@@ -122,7 +115,7 @@ export function AISection() {
 
                 <div
                   style={{
-                    background: "linear-gradient(180deg, transparent 0%, #09090B 100%)",
+                    background: "linear-gradient(180deg, transparent 0%, #f5f5f7 100%)",
                     height: "80%",
                     position: "absolute",
                     bottom: "-2px",
@@ -134,12 +127,12 @@ export function AISection() {
                 />
 
                 {/* Input field */}
-                <div className="bg-zinc-800/50 border border-zinc-700 rounded-t-xl px-5 py-4">
-                  <span className="text-zinc-500 italic">Назначить...</span>
+                <div className="bg-white border border-black/[0.08] rounded-t-xl px-5 py-4">
+                  <span className="text-[#6e6e73] italic">Назначить...</span>
                 </div>
 
                 {/* Dropdown options */}
-                <div className="bg-zinc-900/80 border border-t-0 border-zinc-700 rounded-b-xl py-1">
+                <div className="bg-white border border-t-0 border-black/[0.08] rounded-b-xl py-1">
                   {agents.map((agent, index) => (
                     <div
                       key={agent.name}
@@ -147,12 +140,12 @@ export function AISection() {
                         agent.selected
                           ? {
                               transform: "scale(1.04) rotateX(17deg)",
-                              background: "linear-gradient(#343434 0%, #2d2d2d 100%)",
+                              background: "linear-gradient(#f0f0f3 0%, #e8e8ed 100%)",
                               borderRadius: "6px",
                               height: "48px",
                               position: "relative",
                               boxShadow:
-                                "inset 0 -2.75px 4.75px rgba(255, 255, 255, 0.14), inset 0 -0.752px 0.752px rgba(255, 255, 255, 0.1), 0 54px 73px 3px rgba(0, 0, 0, 0.5)",
+                                "inset 0 -2.75px 4.75px rgba(0,0,0,0.04), 0 4px 12px rgba(0,0,0,0.06)",
                               zIndex: 20,
                               marginLeft: "-12px",
                               marginRight: "-12px",
@@ -172,15 +165,17 @@ export function AISection() {
                         }}
                       >
                         <div className="flex items-center gap-3">
-                          <span className="text-zinc-400 text-lg">{agent.icon}</span>
-                          <span className={agent.selected ? "text-white font-medium" : "text-zinc-300"}>
+                          <span className="text-[#6e6e73] text-lg">{agent.icon}</span>
+                          <span className={agent.selected ? "text-[#1d1d1f] font-medium" : "text-[#424245]"}>
                             {agent.name}
                           </span>
                           {agent.isAgent && (
-                            <span className="text-xs bg-zinc-700 text-zinc-400 px-2 py-0.5 rounded">Агент</span>
+                            <span className="text-xs bg-[#f5f5f7] text-[#6e6e73] border border-black/[0.06] px-2 py-0.5 rounded">
+                              Агент
+                            </span>
                           )}
                         </div>
-                        {agent.selected && <Check className="w-4 h-4 text-zinc-400" />}
+                        {agent.selected && <Icon name="Check" size={16} className="text-[#424245]" />}
                       </div>
                     </div>
                   ))}
@@ -199,26 +194,26 @@ export function AISection() {
           >
             <div className="grid grid-cols-1 md:grid-cols-2">
               {/* Left column */}
-              <div className="border-t border-r border-b border-zinc-800/60 pt-12 pr-12 pb-16">
-                <h3 className="text-zinc-200 font-medium text-xl mb-3">Автопилот для продукта</h3>
-                <p className="text-zinc-500 text-base mb-8">
+              <div className="border-t border-r border-b border-black/[0.08] pt-12 pr-12 pb-16">
+                <h3 className="text-[#1d1d1f] font-medium text-xl mb-3">Автопилот для продукта</h3>
+                <p className="text-[#424245] text-base mb-8">
                   Оптимизируйте рабочие процессы с ИИ-ассистентом для рутинных и ручных задач.
                 </p>
 
                 {/* Triage Intelligence Card */}
-                <div className="bg-zinc-900/30 border border-zinc-800/60 rounded-xl p-5">
+                <div className="bg-white border border-black/[0.06] rounded-xl p-5">
                   <div className="flex items-center gap-2 mb-5">
-                    <svg className="w-4 h-4 text-zinc-500" viewBox="0 0 16 16" fill="currentColor">
+                    <svg className="w-4 h-4 text-[#6e6e73]" viewBox="0 0 16 16" fill="currentColor">
                       <path d="M8 0L9.5 5.5L15 7L9.5 8.5L8 14L6.5 8.5L1 7L6.5 5.5L8 0Z" />
                     </svg>
-                    <span className="text-zinc-500 text-sm">
-                      Умная <span className="text-zinc-300">сортировка</span>
+                    <span className="text-[#6e6e73] text-sm">
+                      Умная <span className="text-[#424245]">сортировка</span>
                     </span>
                   </div>
 
                   {/* Suggestions Row */}
                   <div className="flex items-center gap-3 mb-3">
-                    <span className="text-zinc-600 text-sm w-20">Рекомендации</span>
+                    <span className="text-[#6e6e73] text-sm w-20">Рекомендации</span>
                     <div className="flex items-center gap-2">
                       <span
                         className="flex items-center gap-1.5 rounded-md px-2 py-1 text-sm"
@@ -227,12 +222,12 @@ export function AISection() {
                         <span className="w-4 h-4 bg-white/30 rounded-full" />
                         <span className="text-white">nan</span>
                       </span>
-                      <span className="flex items-center gap-1.5 bg-zinc-800/30 rounded-md px-2 py-1 text-sm text-zinc-600">
-                        <span className="w-3 h-3 border border-zinc-700 rounded" />
+                      <span className="flex items-center gap-1.5 bg-[#f5f5f7] rounded-md px-2 py-1 text-sm text-[#6e6e73]">
+                        <span className="w-3 h-3 border border-black/20 rounded" />
                         Рефакторинг приложения
                       </span>
-                      <span className="flex items-center gap-1.5 text-sm text-zinc-700">
-                        <span className="w-2 h-2 bg-zinc-600 rounded-full" />
+                      <span className="flex items-center gap-1.5 text-sm text-[#6e6e73]">
+                        <span className="w-2 h-2 bg-[#c7c7cc] rounded-full" />
                         Slack
                       </span>
                     </div>
@@ -240,40 +235,40 @@ export function AISection() {
 
                   {/* Duplicate Row */}
                   <div className="flex items-center gap-3 mb-3">
-                    <span className="text-zinc-600 text-sm w-20">Дубликат</span>
+                    <span className="text-[#6e6e73] text-sm w-20">Дубликат</span>
                   </div>
 
                   {/* Related Row */}
                   <div className="flex items-center gap-3 mb-4">
-                    <span className="text-zinc-600 text-sm w-20">Связано с</span>
+                    <span className="text-[#6e6e73] text-sm w-20">Связано с</span>
                   </div>
 
                   {/* Expanded Suggestion Card */}
-                  <div className="bg-zinc-800/40 rounded-lg p-4 ml-4">
+                  <div className="bg-[#f5f5f7] rounded-lg p-4 ml-4">
                     <div className="flex items-center gap-2 mb-3">
-                      <span className="w-5 h-5 bg-zinc-600 rounded-full" />
-                      <span className="text-zinc-300 text-sm font-medium">nan</span>
+                      <span className="w-5 h-5 bg-[#c7c7cc] rounded-full" />
+                      <span className="text-[#424245] text-sm font-medium">nan</span>
                     </div>
 
-                    <p className="text-zinc-500 text-xs mb-2">Почему этот исполнитель</p>
-                    <p className="text-zinc-500 text-sm mb-4">
+                    <p className="text-[#6e6e73] text-xs mb-2">Почему этот исполнитель</p>
+                    <p className="text-[#6e6e73] text-sm mb-4">
                       Этот человек работал над похожими задачами, связанными с производительностью мобильного приложения
                     </p>
 
-                    <p className="text-zinc-500 text-xs mb-2">Альтернативы</p>
+                    <p className="text-[#6e6e73] text-xs mb-2">Альтернативы</p>
                     <div className="flex items-center gap-2 mb-4">
-                      <span className="flex items-center gap-1.5 bg-zinc-700/50 rounded-md px-2 py-1 text-sm">
-                        <span className="w-4 h-4 bg-zinc-500 rounded-full" />
-                        <span className="text-zinc-400">yann</span>
+                      <span className="flex items-center gap-1.5 bg-white border border-black/[0.06] rounded-md px-2 py-1 text-sm">
+                        <span className="w-4 h-4 bg-[#c7c7cc] rounded-full" />
+                        <span className="text-[#424245]">yann</span>
                       </span>
-                      <span className="flex items-center gap-1.5 bg-zinc-700/50 rounded-md px-2 py-1 text-sm">
-                        <span className="w-4 h-4 bg-zinc-500 rounded-full" />
-                        <span className="text-zinc-400">erin</span>
+                      <span className="flex items-center gap-1.5 bg-white border border-black/[0.06] rounded-md px-2 py-1 text-sm">
+                        <span className="w-4 h-4 bg-[#c7c7cc] rounded-full" />
+                        <span className="text-[#424245]">erin</span>
                       </span>
                     </div>
 
-                    <button className="w-full flex items-center justify-center gap-2 bg-zinc-700/50 hover:bg-zinc-600/50 text-zinc-300 text-sm py-2.5 rounded-md transition-colors">
-                      <Check className="w-4 h-4" />
+                    <button className="w-full flex items-center justify-center gap-2 bg-white border border-black/[0.08] hover:bg-[#f5f5f7] text-[#424245] text-sm py-2.5 rounded-md transition-colors">
+                      <Icon name="Check" size={16} />
                       Принять
                     </button>
                   </div>
@@ -281,49 +276,49 @@ export function AISection() {
               </div>
 
               {/* Right column */}
-              <div className="border-t border-b border-zinc-800/60 pt-12 pl-12 pb-16">
-                <h3 className="text-zinc-200 font-medium text-xl mb-3">Orbit MCP</h3>
-                <p className="text-zinc-500 text-base mb-8">
+              <div className="border-t border-b border-black/[0.08] pt-12 pl-12 pb-16">
+                <h3 className="text-[#1d1d1f] font-medium text-xl mb-3">Orbit MCP</h3>
+                <p className="text-[#424245] text-base mb-8">
                   Подключите Orbit к любимым инструментам: Cursor, Claude, ChatGPT и другим.
                 </p>
 
                 {/* MCP Code Snippet */}
-                <div className="bg-zinc-900/30 border border-zinc-800/60 rounded-xl p-5 font-mono text-sm">
-                  <p className="text-zinc-700 mb-3">//mcp.orbit.app/sse</p>
+                <div className="bg-white border border-black/[0.06] rounded-xl p-5 font-mono text-sm">
+                  <p className="text-[#6e6e73] mb-3">//mcp.orbit.app/sse</p>
                   <div className="space-y-1 mb-6">
                     <p>
-                      <span className="text-orange-400/70">"mcpServers"</span>
-                      <span className="text-zinc-500">: {"{"}</span>
+                      <span className="text-orange-500/80">"mcpServers"</span>
+                      <span className="text-[#6e6e73]">: {"{"}</span>
                     </p>
                     <p className="pl-4">
-                      <span className="text-orange-400/70">"orbit"</span>
-                      <span className="text-zinc-500">: {"{"}</span>
+                      <span className="text-orange-500/80">"orbit"</span>
+                      <span className="text-[#6e6e73]">: {"{"}</span>
                     </p>
                     <p className="pl-8">
-                      <span className="text-orange-400/70">"command"</span>
-                      <span className="text-zinc-500">: </span>
-                      <span className="text-green-400/70">"npx"</span>
+                      <span className="text-orange-500/80">"command"</span>
+                      <span className="text-[#6e6e73]">: </span>
+                      <span className="text-green-600/80">"npx"</span>
                     </p>
                   </div>
 
                   {/* Ask Anything Input */}
-                  <div className="bg-zinc-800/40 rounded-lg p-4">
+                  <div className="bg-[#f5f5f7] rounded-lg p-4">
                     <div className="flex items-center gap-2 mb-4">
-                      <span className="w-0.5 h-5 bg-zinc-600" />
-                      <span className="text-zinc-600">Спросите что угодно</span>
+                      <span className="w-0.5 h-5 bg-[#c7c7cc]" />
+                      <span className="text-[#6e6e73]">Спросите что угодно</span>
                     </div>
 
                     <div className="flex items-center gap-2">
-                      <button className="flex items-center gap-1.5 border border-zinc-700/60 text-zinc-500 text-sm px-3 py-1.5 rounded-full hover:bg-zinc-700/30 transition-colors">
-                        <Paperclip className="w-3.5 h-3.5" />
+                      <button className="flex items-center gap-1.5 border border-black/[0.08] bg-white text-[#424245] text-sm px-3 py-1.5 rounded-full hover:bg-[#f5f5f7] transition-colors">
+                        <Icon name="Paperclip" size={14} />
                         Файл
                       </button>
-                      <button className="flex items-center gap-1.5 border border-zinc-700/60 text-zinc-500 text-sm px-3 py-1.5 rounded-full hover:bg-zinc-700/30 transition-colors">
-                        <Globe className="w-3.5 h-3.5" />
+                      <button className="flex items-center gap-1.5 border border-black/[0.08] bg-white text-[#424245] text-sm px-3 py-1.5 rounded-full hover:bg-[#f5f5f7] transition-colors">
+                        <Icon name="Globe" size={14} />
                         Поиск
                       </button>
-                      <button className="flex items-center gap-1.5 border border-zinc-700/60 text-zinc-500 text-sm px-3 py-1.5 rounded-full hover:bg-zinc-700/30 transition-colors">
-                        <Lightbulb className="w-3.5 h-3.5" />
+                      <button className="flex items-center gap-1.5 border border-black/[0.08] bg-white text-[#424245] text-sm px-3 py-1.5 rounded-full hover:bg-[#f5f5f7] transition-colors">
+                        <Icon name="Lightbulb" size={14} />
                         Анализ
                       </button>
                     </div>

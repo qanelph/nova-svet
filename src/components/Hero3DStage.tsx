@@ -34,7 +34,7 @@ export function Hero3DStage() {
 
   return (
     <>
-      <section className="relative min-h-screen overflow-hidden" style={{ backgroundColor: "#09090B" }}>
+      <section className="relative min-h-screen overflow-hidden" style={{ backgroundColor: "#ffffff" }}>
         <Navbar />
 
         {/* Subtle glow */}
@@ -46,7 +46,7 @@ export function Hero3DStage() {
             transform: "translate(-50%, -30%)",
             width: "1200px",
             height: "800px",
-            background: "radial-gradient(ellipse at center, rgba(99, 102, 241, 0.08) 0%, transparent 70%)",
+            background: "radial-gradient(ellipse at center, rgba(0,113,227,0.04) 0%, transparent 70%)",
           }}
         />
 
@@ -59,7 +59,8 @@ export function Hero3DStage() {
                 initial={{ opacity: 0, y: 20 }}
                 animate={{ opacity: 1, y: 0 }}
                 transition={{ duration: 0.6 }}
-                className="text-4xl md:text-5xl lg:text-[56px] font-medium text-white leading-[1.1] text-balance"
+                className="text-4xl md:text-5xl lg:text-[56px] leading-[1.1] text-balance text-[#1d1d1f]"
+                style={{ fontWeight: 600, letterSpacing: "-0.01em" }}
               >
                 Orbit - инструмент для планирования и создания продуктов
               </motion.h1>
@@ -67,7 +68,7 @@ export function Hero3DStage() {
                 initial={{ opacity: 0, y: 20 }}
                 animate={{ opacity: 1, y: 0 }}
                 transition={{ duration: 0.6, delay: 0.1 }}
-                className="mt-6 text-lg text-zinc-400"
+                className="mt-6 text-lg text-[#424245]"
               >
                 Система для современной разработки.
                 <br />
@@ -79,11 +80,11 @@ export function Hero3DStage() {
                 transition={{ duration: 0.6, delay: 0.2 }}
                 className="mt-8 flex items-center gap-6"
               >
-                <button className="px-5 py-2.5 bg-white text-zinc-900 font-medium rounded-lg hover:bg-zinc-100 transition-colors text-sm">
+                <button className="px-5 py-2.5 bg-[#0071e3] text-white font-medium rounded-full hover:bg-[#0077ed] transition-colors text-sm">
                   Начать работу
                 </button>
-                <button className="text-zinc-300 font-medium hover:text-white transition-colors flex items-center gap-2 text-sm">
-                  <span className="text-zinc-500">Новинка:</span> Orbit-агент для Slack
+                <button className="text-[#0071e3] font-medium hover:text-[#0077ed] transition-colors flex items-center gap-2 text-sm">
+                  <span className="text-[#6e6e73]">Новинка:</span> Orbit-агент для Slack
                   <span aria-hidden="true">→</span>
                 </button>
               </motion.div>
@@ -107,7 +108,7 @@ export function Hero3DStage() {
             <div
               className="absolute bottom-0 left-0 right-0 h-72 z-10 pointer-events-none"
               style={{
-                background: "linear-gradient(to top, #09090B 20%, transparent 100%)",
+                background: "linear-gradient(to top, #ffffff 20%, transparent 100%)",
               }}
             />
 
@@ -135,11 +136,11 @@ export function Hero3DStage() {
                   ease: [0.22, 1, 0.36, 1],
                 }}
                 style={{
-                  backgroundColor: "#09090B",
+                  backgroundColor: "#f5f5f7",
                   transformOrigin: "0 0",
                   backfaceVisibility: "hidden",
                   WebkitBackfaceVisibility: "hidden",
-                  border: "1px solid #1e1e1e",
+                  border: "1px solid #e5e5e5",
                   borderRadius: "10px",
                   width: "1600px",
                   height: "900px",

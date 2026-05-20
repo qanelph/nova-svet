@@ -1,28 +1,19 @@
-import { ChevronRight } from "lucide-react"
+import Icon from "@/components/ui/icon"
 
 export function ProductDirectionSection() {
   return (
-    <section className="relative py-40 px-6 md:px-12 lg:px-24">
-      {/* Gradient overlay at top */}
-      <div
-        className="absolute inset-x-0 top-0 pointer-events-none"
-        style={{
-          height: "20%",
-          background: "linear-gradient(to bottom, rgba(255,255,255,0.05), transparent 100%)",
-        }}
-      />
-
+    <section className="relative py-40 px-6 md:px-12 lg:px-24" style={{ backgroundColor: "#ffffff" }}>
       <div className="max-w-6xl mx-auto">
         {/* Section label */}
         <div className="flex items-center gap-2 mb-6">
           <div className="w-3 h-3 rounded-full bg-green-500" />
-          <span className="text-zinc-400 text-sm">Проекты и долгосрочное планирование</span>
-          <ChevronRight className="w-4 h-4 text-zinc-500" />
+          <span className="text-[#424245] text-sm">Проекты и долгосрочное планирование</span>
+          <Icon name="ChevronRight" size={16} className="text-[#6e6e73]" />
         </div>
 
         {/* Section heading */}
         <h2
-          className="text-3xl sm:text-4xl md:text-5xl lg:text-[56px] font-medium text-white mb-8 max-w-3xl"
+          className="text-3xl sm:text-4xl md:text-5xl lg:text-[56px] font-medium text-[#1d1d1f] mb-8 max-w-3xl"
           style={{
             letterSpacing: "-0.0325em",
             fontVariationSettings: '"opsz" 28',
@@ -34,9 +25,9 @@ export function ProductDirectionSection() {
         </h2>
 
         {/* Description */}
-        <p className="text-zinc-400 text-lg max-w-md mb-16">
-          <span className="text-white font-medium">Объедините команду вокруг единой дорожной карты.</span> Планируйте,
-          управляйте и отслеживайте все инициативы с помощью визуальных инструментов Orbit.
+        <p className="text-[#424245] text-lg max-w-md mb-16">
+          <span className="text-[#1d1d1f] font-medium">Объедините команду вокруг единой дорожной карты.</span>{" "}
+          Планируйте, управляйте и отслеживайте все инициативы с помощью визуальных инструментов Orbit.
         </p>
 
         {/* 3D Timeline Visualization */}
@@ -58,14 +49,14 @@ export function ProductDirectionSection() {
             <div className="relative h-[400px]">
               {/* Diagonal dashed line */}
               <div
-                className="absolute w-[1px] bg-zinc-600/50"
+                className="absolute w-[1px]"
                 style={{
                   height: "600px",
                   left: "55%",
                   top: "-100px",
                   transform: "rotate(0deg)",
                   backgroundImage:
-                    "repeating-linear-gradient(to bottom, transparent, transparent 4px, rgba(113, 113, 122, 0.5) 4px, rgba(113, 113, 122, 0.5) 8px)",
+                    "repeating-linear-gradient(to bottom, transparent, transparent 4px, rgba(180,180,185,0.6) 4px, rgba(180,180,185,0.6) 8px)",
                 }}
               />
 
@@ -76,7 +67,7 @@ export function ProductDirectionSection() {
                   {Array.from({ length: 60 }).map((_, i) => (
                     <div
                       key={i}
-                      className="bg-zinc-600/60"
+                      className="bg-[#c7c7cc]"
                       style={{
                         width: "1px",
                         height: i % 7 === 0 ? "16px" : "8px",
@@ -87,35 +78,35 @@ export function ProductDirectionSection() {
               </div>
 
               {/* Date labels */}
-              <div className="absolute text-zinc-500 text-sm" style={{ left: "8%", top: "80px" }}>
+              <div className="absolute text-[#6e6e73] text-sm" style={{ left: "8%", top: "80px" }}>
                 30
               </div>
-              <div className="absolute text-zinc-500 text-sm" style={{ left: "18%", top: "55px" }}>
+              <div className="absolute text-[#6e6e73] text-sm" style={{ left: "18%", top: "55px" }}>
                 3 АВГ
               </div>
-              <div className="absolute text-zinc-500 text-sm" style={{ left: "32%", top: "35px" }}>
+              <div className="absolute text-[#6e6e73] text-sm" style={{ left: "32%", top: "35px" }}>
                 10
               </div>
-              <div className="absolute text-zinc-500 text-sm" style={{ left: "48%", top: "15px" }}>
+              <div className="absolute text-[#6e6e73] text-sm" style={{ left: "48%", top: "15px" }}>
                 17
               </div>
               <div
-                className="absolute px-3 py-1 rounded-md bg-zinc-700/80 text-zinc-300 text-sm font-medium"
+                className="absolute px-3 py-1 rounded-md bg-[#f5f5f7] border border-black/[0.08] text-[#424245] text-sm font-medium"
                 style={{ left: "58%", top: "-10px" }}
               >
                 22 АВГ
               </div>
-              <div className="absolute text-zinc-500 text-sm" style={{ left: "70%", top: "-5px" }}>
+              <div className="absolute text-[#6e6e73] text-sm" style={{ left: "70%", top: "-5px" }}>
                 24
               </div>
-              <div className="absolute text-zinc-500/50 text-sm" style={{ left: "88%", top: "-25px" }}>
+              <div className="absolute text-[#6e6e73]/50 text-sm" style={{ left: "88%", top: "-25px" }}>
                 СЕН
               </div>
 
               {/* Project bars */}
               {/* Realtime inference bar */}
               <div
-                className="absolute rounded-lg bg-zinc-800/90 border border-zinc-700/50 px-4 py-3 flex items-center gap-3"
+                className="absolute rounded-lg bg-[#f5f5f7] border border-black/[0.08] px-4 py-3 flex items-center gap-3"
                 style={{
                   left: "5%",
                   top: "100px",
@@ -123,8 +114,8 @@ export function ProductDirectionSection() {
                   height: "48px",
                 }}
               >
-                <div className="w-4 h-4 rotate-45 bg-zinc-500/60" />
-                <span className="text-zinc-300 text-sm font-medium">Инференс в реальном времени</span>
+                <div className="w-4 h-4 rotate-45 bg-[#c7c7cc]" />
+                <span className="text-[#424245] text-sm font-medium">Инференс в реальном времени</span>
                 <div
                   className="absolute w-5 h-5 rotate-45 border-2 border-green-500 bg-transparent"
                   style={{ right: "15%", top: "50%", transform: "translateY(-50%) rotate(45deg)" }}
@@ -133,7 +124,7 @@ export function ProductDirectionSection() {
 
               {/* Prototype bar */}
               <div
-                className="absolute rounded-lg bg-zinc-800/70 border border-zinc-700/40 px-4 py-3 flex items-center gap-3"
+                className="absolute rounded-lg bg-[#f5f5f7]/70 border border-black/[0.06] px-4 py-3 flex items-center gap-3"
                 style={{
                   left: "15%",
                   top: "155px",
@@ -141,13 +132,13 @@ export function ProductDirectionSection() {
                   height: "44px",
                 }}
               >
-                <div className="w-3 h-3 rotate-45 bg-zinc-600/60" />
-                <span className="text-zinc-500 text-sm">Прототип</span>
+                <div className="w-3 h-3 rotate-45 bg-[#c7c7cc]" />
+                <span className="text-[#6e6e73] text-sm">Прототип</span>
               </div>
 
               {/* Beta bar */}
               <div
-                className="absolute rounded-lg bg-zinc-800/90 border border-zinc-700/50 px-4 py-3 flex items-center justify-between"
+                className="absolute rounded-lg bg-[#f5f5f7] border border-black/[0.08] px-4 py-3 flex items-center justify-between"
                 style={{
                   left: "45%",
                   top: "155px",
@@ -155,17 +146,17 @@ export function ProductDirectionSection() {
                   height: "48px",
                 }}
               >
-                <span className="text-zinc-400 text-sm">Бета</span>
+                <span className="text-[#424245] text-sm">Бета</span>
                 <div className="flex gap-0.5">
-                  <div className="w-2.5 h-2.5 rotate-45 bg-zinc-500/60" />
-                  <div className="w-2.5 h-2.5 rotate-45 bg-zinc-500/60" />
-                  <div className="w-2.5 h-2.5 rotate-45 bg-zinc-500/60" />
+                  <div className="w-2.5 h-2.5 rotate-45 bg-[#c7c7cc]" />
+                  <div className="w-2.5 h-2.5 rotate-45 bg-[#c7c7cc]" />
+                  <div className="w-2.5 h-2.5 rotate-45 bg-[#c7c7cc]" />
                 </div>
               </div>
 
               {/* RLHF fine tuning bar */}
               <div
-                className="absolute rounded-lg bg-zinc-800/70 border border-zinc-700/40 px-4 py-3 flex items-center justify-between"
+                className="absolute rounded-lg bg-[#f5f5f7]/70 border border-black/[0.06] px-4 py-3 flex items-center justify-between"
                 style={{
                   left: "35%",
                   top: "240px",
@@ -173,10 +164,10 @@ export function ProductDirectionSection() {
                   height: "48px",
                 }}
               >
-                <span className="text-zinc-400 text-sm">RLHF-дообучение</span>
+                <span className="text-[#424245] text-sm">RLHF-дообучение</span>
                 <div className="flex gap-0.5">
-                  <div className="w-2.5 h-2.5 rotate-45 bg-zinc-500/60" />
-                  <div className="w-2.5 h-2.5 rotate-45 bg-zinc-500/60" />
+                  <div className="w-2.5 h-2.5 rotate-45 bg-[#c7c7cc]" />
+                  <div className="w-2.5 h-2.5 rotate-45 bg-[#c7c7cc]" />
                 </div>
               </div>
             </div>
@@ -186,65 +177,65 @@ export function ProductDirectionSection() {
         {/* Bottom two-column section */}
         <div className="grid grid-cols-1 md:grid-cols-2">
           {/* Left column - Manage projects end-to-end */}
-          <div className="border-t border-r border-b border-zinc-800 pt-10 pr-10 pb-16">
-            <h3 className="text-xl font-medium text-zinc-200 mb-3">Управляйте проектами от А до Я</h3>
-            <p className="text-zinc-500 text-base leading-relaxed mb-8">
+          <div className="border-t border-r border-b border-black/[0.08] pt-10 pr-10 pb-16">
+            <h3 className="text-xl font-medium text-[#1d1d1f] mb-3">Управляйте проектами от А до Я</h3>
+            <p className="text-[#424245] text-base leading-relaxed mb-8">
               Объедините спецификации, этапы, задачи и документацию в одном месте.
             </p>
 
-            <div className="rounded-xl border border-zinc-800 bg-zinc-900/50 p-5">
-              <h4 className="text-lg font-medium text-zinc-200 mb-5">Обзор проекта</h4>
+            <div className="rounded-xl border border-black/[0.06] bg-[#f5f5f7] p-5">
+              <h4 className="text-lg font-medium text-[#1d1d1f] mb-5">Обзор проекта</h4>
 
               {/* Properties row */}
               <div className="flex items-center gap-4 mb-4">
-                <span className="text-zinc-500 text-sm w-20">Свойства</span>
+                <span className="text-[#6e6e73] text-sm w-20">Свойства</span>
                 <div className="flex items-center gap-2">
-                  <span className="flex items-center gap-1.5 px-2 py-1 rounded bg-zinc-800 text-zinc-300 text-xs">
+                  <span className="flex items-center gap-1.5 px-2 py-1 rounded bg-white border border-black/[0.06] text-[#424245] text-xs">
                     <span className="w-2 h-2 rounded-full bg-yellow-500" />
                     В работе
                   </span>
-                  <span className="flex items-center gap-1.5 px-2 py-1 rounded bg-zinc-800 text-zinc-300 text-xs">
+                  <span className="flex items-center gap-1.5 px-2 py-1 rounded bg-white border border-black/[0.06] text-[#424245] text-xs">
                     <svg className="w-3 h-3" viewBox="0 0 16 16" fill="currentColor">
                       <rect x="2" y="2" width="12" height="12" rx="2" />
                     </svg>
                     ENG
                   </span>
                   <div className="flex -space-x-1.5">
-                    <div className="w-5 h-5 rounded-full bg-zinc-600 border border-zinc-900" />
-                    <div className="w-5 h-5 rounded-full bg-zinc-500 border border-zinc-900" />
-                    <div className="w-5 h-5 rounded-full bg-zinc-700 border border-zinc-900" />
+                    <div className="w-5 h-5 rounded-full bg-[#c7c7cc] border border-white" />
+                    <div className="w-5 h-5 rounded-full bg-[#a1a1a6] border border-white" />
+                    <div className="w-5 h-5 rounded-full bg-[#d1d1d6] border border-white" />
                   </div>
                 </div>
               </div>
 
               {/* Resources row */}
               <div className="flex items-center gap-4 mb-4">
-                <span className="text-zinc-500 text-sm w-20">Ресурсы</span>
+                <span className="text-[#6e6e73] text-sm w-20">Ресурсы</span>
                 <div className="flex items-center gap-2">
-                  <span className="flex items-center gap-1.5 px-2 py-1 rounded bg-zinc-800 text-zinc-300 text-xs">
-                    <span className="text-purple-400">Исследование</span>
+                  <span className="flex items-center gap-1.5 px-2 py-1 rounded bg-white border border-black/[0.06] text-[#424245] text-xs">
+                    <span className="text-purple-500">Исследование</span>
                   </span>
-                  <span className="flex items-center gap-1.5 px-2 py-1 rounded bg-zinc-800 text-zinc-400 text-xs">
-                    <span className="text-yellow-500">Интервью</span>
+                  <span className="flex items-center gap-1.5 px-2 py-1 rounded bg-white border border-black/[0.06] text-[#424245] text-xs">
+                    <span className="text-yellow-600">Интервью</span>
                   </span>
                 </div>
               </div>
 
               {/* Milestones row */}
               <div className="flex items-start gap-4">
-                <span className="text-zinc-500 text-sm w-20 pt-1">Этапы</span>
+                <span className="text-[#6e6e73] text-sm w-20 pt-1">Этапы</span>
                 <div className="flex flex-col gap-2">
-                  <span className="flex items-center gap-2 text-zinc-300 text-sm">
+                  <span className="flex items-center gap-2 text-[#424245] text-sm">
                     <span className="w-2.5 h-2.5 rotate-45 bg-purple-500" />
-                    Дизайн-ревью <span className="text-zinc-500">100%</span>
+                    Дизайн-ревью <span className="text-[#6e6e73]">100%</span>
                   </span>
-                  <span className="flex items-center gap-2 text-zinc-300 text-sm">
+                  <span className="flex items-center gap-2 text-[#424245] text-sm">
                     <span className="w-2.5 h-2.5 rotate-45 bg-purple-500" />
-                    Внутренняя альфа <span className="text-zinc-500">100% из 10</span>
+                    Внутренняя альфа <span className="text-[#6e6e73]">100% из 10</span>
                   </span>
-                  <span className="flex items-center gap-2 text-zinc-400 text-sm">
-                    <span className="w-2.5 h-2.5 rotate-45 border border-zinc-500 bg-transparent" />
-                    Релиз <span className="text-zinc-500">25% из 53</span>
+                  <span className="flex items-center gap-2 text-[#6e6e73] text-sm">
+                    <span className="w-2.5 h-2.5 rotate-45 border border-black/20 bg-transparent" />
+                    Релиз <span className="text-[#6e6e73]">25% из 53</span>
                   </span>
                 </div>
               </div>
@@ -252,39 +243,39 @@ export function ProductDirectionSection() {
           </div>
 
           {/* Right column - Project updates */}
-          <div className="border-t border-b border-zinc-800 pt-10 pl-10 pb-16">
-            <h3 className="text-xl font-medium text-zinc-200 mb-3">Обновления проекта</h3>
-            <p className="text-zinc-500 text-base leading-relaxed mb-8">
+          <div className="border-t border-b border-black/[0.08] pt-10 pl-10 pb-16">
+            <h3 className="text-xl font-medium text-[#1d1d1f] mb-3">Обновления проекта</h3>
+            <p className="text-[#424245] text-base leading-relaxed mb-8">
               Сообщайте о прогрессе и статусе проекта с помощью встроенных отчетов.
             </p>
 
             <div className="relative h-48">
               {/* Off track card (back) */}
               <div
-                className="absolute rounded-lg bg-zinc-800/40 border border-zinc-700/30 px-4 py-2"
+                className="absolute rounded-lg bg-[#f5f5f7]/60 border border-black/[0.06] px-4 py-2"
                 style={{ top: 0, left: "10%", width: "80%" }}
               >
-                <span className="flex items-center gap-2 text-zinc-500 text-sm">
-                  <span className="w-1.5 h-1.5 rounded-full bg-zinc-500" />
+                <span className="flex items-center gap-2 text-[#6e6e73] text-sm">
+                  <span className="w-1.5 h-1.5 rounded-full bg-[#c7c7cc]" />
                   Отстает
                 </span>
               </div>
 
               {/* At risk card (middle) */}
               <div
-                className="absolute rounded-lg bg-zinc-800/60 border border-zinc-700/40 px-4 py-2"
+                className="absolute rounded-lg bg-[#f5f5f7]/80 border border-black/[0.08] px-4 py-2"
                 style={{ top: "30px", left: "5%", width: "85%" }}
               >
-                <span className="flex items-center gap-2 text-zinc-400 text-sm">
-                  <span className="w-1.5 h-1.5 rounded-full bg-zinc-400" />
+                <span className="flex items-center gap-2 text-[#424245] text-sm">
+                  <span className="w-1.5 h-1.5 rounded-full bg-[#a1a1a6]" />
                   Под риском
                 </span>
               </div>
 
               {/* On track card (front) */}
               <div
-                className="absolute rounded-xl bg-zinc-800/90 border border-zinc-700/50 px-5 py-4"
-                style={{ top: "60px", left: 0, width: "95%" }}
+                className="absolute rounded-xl bg-white border border-black/[0.08] px-5 py-4"
+                style={{ top: "60px", left: 0, width: "95%", boxShadow: "0 2px 12px rgba(0,0,0,0.06)" }}
               >
                 <div className="flex items-center gap-2 mb-2">
                   <span className="w-5 h-5 rounded-full bg-green-500/20 flex items-center justify-center">
@@ -292,19 +283,19 @@ export function ProductDirectionSection() {
                       <path d="M13.78 4.22a.75.75 0 010 1.06l-7.25 7.25a.75.75 0 01-1.06 0L2.22 9.28a.75.75 0 011.06-1.06L6 10.94l6.72-6.72a.75.75 0 011.06 0z" />
                     </svg>
                   </span>
-                  <span className="text-green-500 font-medium text-sm">По плану</span>
+                  <span className="text-green-600 font-medium text-sm">По плану</span>
                 </div>
-                <p className="text-zinc-300 text-sm mb-3">Готовы к запуску в четверг</p>
-                <span className="text-zinc-500 text-xs">8 сен</span>
+                <p className="text-[#424245] text-sm mb-3">Готовы к запуску в четверг</p>
+                <span className="text-[#6e6e73] text-xs">8 сен</span>
               </div>
             </div>
           </div>
         </div>
 
-        <div className="grid grid-cols-1 md:grid-cols-2 border-b border-zinc-800">
+        <div className="grid grid-cols-1 md:grid-cols-2 border-b border-black/[0.08]">
           {/* Left column - Feature list */}
-          <div className="border-r border-zinc-800 pt-16 pr-10 pb-16 flex flex-col justify-center">
-            <h3 className="text-2xl font-medium text-zinc-200 mb-8 leading-tight">
+          <div className="border-r border-black/[0.08] pt-16 pr-10 pb-16 flex flex-col justify-center">
+            <h3 className="text-2xl font-medium text-[#1d1d1f] mb-8 leading-tight">
               Генерируйте идеи
               <br />
               и планируйте работу
@@ -312,35 +303,35 @@ export function ProductDirectionSection() {
             <div className="flex flex-col gap-3">
               <div className="flex items-center gap-3">
                 <div className="w-1 h-5 rounded-full bg-green-500" />
-                <span className="text-zinc-200 font-medium">Совместные документы</span>
+                <span className="text-[#1d1d1f] font-medium">Совместные документы</span>
               </div>
               <div className="flex items-center gap-3">
                 <div className="w-1 h-5 rounded-full bg-green-500/50" />
-                <span className="text-zinc-400">Комментарии в тексте</span>
+                <span className="text-[#424245]">Комментарии в тексте</span>
               </div>
               <div className="flex items-center gap-3">
                 <div className="w-1 h-5 rounded-full bg-green-500/30" />
-                <span className="text-zinc-500">Создание задач из текста</span>
+                <span className="text-[#6e6e73]">Создание задач из текста</span>
               </div>
             </div>
           </div>
 
           {/* Right column - Document mockup */}
           <div className="pt-10 pl-10 pb-16">
-            <div className="rounded-xl border border-zinc-800 bg-zinc-900/50 overflow-hidden">
+            <div className="rounded-xl border border-black/[0.06] bg-[#f5f5f7] overflow-hidden">
               {/* Header */}
-              <div className="flex items-center gap-2 px-4 py-3 border-b border-zinc-800 text-zinc-400 text-sm">
+              <div className="flex items-center gap-2 px-4 py-3 border-b border-black/[0.06] text-[#424245] text-sm">
                 <svg className="w-4 h-4" viewBox="0 0 16 16" fill="currentColor">
                   <path d="M3.5 2A1.5 1.5 0 002 3.5v9A1.5 1.5 0 003.5 14h9a1.5 1.5 0 001.5-1.5v-9A1.5 1.5 0 0012.5 2h-9z" />
                 </svg>
                 <span>Spice harvester</span>
-                <span className="text-zinc-600">›</span>
+                <span className="text-[#6e6e73]">›</span>
                 <span>Спецификация</span>
-                <span className="ml-auto text-zinc-600">...</span>
+                <span className="ml-auto text-[#6e6e73]">...</span>
               </div>
 
               {/* Content */}
-              <div className="p-5">
+              <div className="p-5 bg-white">
                 {/* Icon */}
                 <div className="w-10 h-10 rounded-lg bg-green-500/20 flex items-center justify-center mb-4">
                   <svg className="w-5 h-5 text-green-500" viewBox="0 0 16 16" fill="currentColor">
@@ -350,9 +341,9 @@ export function ProductDirectionSection() {
 
                 {/* Title with cursor */}
                 <div className="mb-3 relative inline-block">
-                  <span className="text-zinc-200 text-lg font-medium">Совместная работа над</span>
+                  <span className="text-[#1d1d1f] text-lg font-medium">Совместная работа над</span>
                   <span className="relative mx-1">
-                    <span className="text-zinc-200 text-lg font-medium bg-green-500/20 px-0.5">идеями</span>
+                    <span className="text-[#1d1d1f] text-lg font-medium bg-green-500/15 px-0.5">идеями</span>
                     <span className="absolute -top-4 right-0 px-1.5 py-0.5 rounded text-[10px] bg-green-600 text-white">
                       zoe
                     </span>
@@ -360,10 +351,10 @@ export function ProductDirectionSection() {
                 </div>
 
                 {/* Description with cursor */}
-                <p className="text-zinc-400 text-sm leading-relaxed mb-6">
+                <p className="text-[#424245] text-sm leading-relaxed mb-6">
                   Записывайте идеи и работайте над{" "}
                   <span className="relative inline">
-                    <span className="bg-purple-500/20 px-0.5">спе</span>
+                    <span className="bg-purple-500/15 px-0.5">спе</span>
                     <span className="absolute -bottom-4 left-0 px-1.5 py-0.5 rounded text-[10px] bg-purple-600 text-white">
                       quinn
                     </span>
@@ -375,41 +366,38 @@ export function ProductDirectionSection() {
                 {/* Placeholder text lines */}
                 <div className="flex flex-col gap-2 mt-8">
                   <div className="flex gap-2 flex-wrap">
-                    <div className="h-2 bg-zinc-700/50 rounded w-16" />
-                    <div className="h-2 bg-zinc-700/30 rounded w-24" />
-                    <div className="h-2 bg-zinc-700/50 rounded w-12" />
-                    <div className="h-2 bg-orange-500/40 rounded w-20" />
-                    <div className="h-2 bg-zinc-700/30 rounded w-16" />
-                    <div className="h-2 bg-zinc-700/50 rounded w-28" />
-                    <div className="h-2 bg-orange-500/40 rounded w-8" />
+                    <div className="h-2 bg-[#e5e5ea] rounded w-16" />
+                    <div className="h-2 bg-[#d1d1d6] rounded w-24" />
+                    <div className="h-2 bg-[#e5e5ea] rounded w-12" />
+                    <div className="h-2 bg-orange-400/30 rounded w-20" />
+                    <div className="h-2 bg-[#d1d1d6] rounded w-16" />
+                    <div className="h-2 bg-[#e5e5ea] rounded w-28" />
                   </div>
                   <div className="flex gap-2 flex-wrap">
-                    <div className="h-2 bg-zinc-700/30 rounded w-20" />
-                    <div className="h-2 bg-zinc-700/50 rounded w-8" />
-                    <div className="h-2 bg-zinc-700/30 rounded w-28" />
-                    <div className="h-2 bg-orange-500/40 rounded w-12" />
-                    <div className="h-2 bg-zinc-700/50 rounded w-16" />
-                    <div className="h-2 bg-zinc-700/30 rounded w-24" />
+                    <div className="h-2 bg-[#e5e5ea] rounded w-20" />
+                    <div className="h-2 bg-orange-400/30 rounded w-12" />
+                    <div className="h-2 bg-[#e5e5ea] rounded w-16" />
+                    <div className="h-2 bg-[#d1d1d6] rounded w-24" />
                   </div>
                   <div className="flex gap-2 flex-wrap">
-                    <div className="h-2 bg-zinc-700/50 rounded w-24" />
-                    <div className="h-2 bg-zinc-700/30 rounded w-16" />
-                    <div className="h-2 bg-orange-500/40 rounded w-20" />
-                    <div className="h-2 bg-zinc-700/50 rounded w-8" />
+                    <div className="h-2 bg-[#e5e5ea] rounded w-24" />
+                    <div className="h-2 bg-[#d1d1d6] rounded w-16" />
+                    <div className="h-2 bg-orange-400/30 rounded w-20" />
+                    <div className="h-2 bg-[#e5e5ea] rounded w-8" />
                   </div>
                   <div className="flex gap-2">
-                    <div className="h-2 bg-zinc-700/50 rounded w-12" />
-                    <div className="h-2 bg-zinc-700/30 rounded w-16" />
+                    <div className="h-2 bg-[#e5e5ea] rounded w-12" />
+                    <div className="h-2 bg-[#d1d1d6] rounded w-16" />
                   </div>
                   <div className="h-6" />
                   <div className="flex gap-2 flex-wrap">
-                    <div className="h-2 bg-zinc-700/30 rounded w-24" />
-                    <div className="h-2 bg-zinc-700/50 rounded w-16" />
-                    <div className="h-2 bg-zinc-700/30 rounded w-20" />
-                    <div className="h-2 bg-orange-500/40 rounded w-8" />
-                    <div className="h-2 bg-zinc-700/50 rounded w-12" />
-                    <div className="h-2 bg-zinc-700/30 rounded w-28" />
-                    <div className="h-2 bg-orange-500/40 rounded w-16" />
+                    <div className="h-2 bg-[#d1d1d6] rounded w-24" />
+                    <div className="h-2 bg-[#e5e5ea] rounded w-16" />
+                    <div className="h-2 bg-[#d1d1d6] rounded w-20" />
+                    <div className="h-2 bg-orange-400/30 rounded w-8" />
+                    <div className="h-2 bg-[#e5e5ea] rounded w-12" />
+                    <div className="h-2 bg-[#d1d1d6] rounded w-28" />
+                    <div className="h-2 bg-orange-400/30 rounded w-16" />
                   </div>
                 </div>
               </div>
@@ -422,7 +410,7 @@ export function ProductDirectionSection() {
           <div>
             <div className="flex items-center gap-2 mb-3">
               <svg
-                className="w-5 h-5 text-zinc-400"
+                className="w-5 h-5 text-[#424245]"
                 viewBox="0 0 20 20"
                 fill="none"
                 stroke="currentColor"
@@ -432,16 +420,16 @@ export function ProductDirectionSection() {
                 <circle cx="10" cy="10" r="4" />
                 <circle cx="10" cy="10" r="1" fill="currentColor" />
               </svg>
-              <span className="text-zinc-200 font-medium">Инициативы</span>
+              <span className="text-[#1d1d1f] font-medium">Инициативы</span>
             </div>
-            <p className="text-zinc-500 text-sm leading-relaxed">Координируйте стратегические усилия.</p>
+            <p className="text-[#6e6e73] text-sm leading-relaxed">Координируйте стратегические усилия.</p>
           </div>
 
           {/* Cross-team projects */}
           <div>
             <div className="flex items-center gap-2 mb-3">
               <svg
-                className="w-5 h-5 text-zinc-400"
+                className="w-5 h-5 text-[#424245]"
                 viewBox="0 0 20 20"
                 fill="none"
                 stroke="currentColor"
@@ -450,32 +438,32 @@ export function ProductDirectionSection() {
                 <circle cx="10" cy="10" r="8" />
                 <path d="M2 10h16M10 2a15 15 0 010 16M10 2a15 15 0 000 16" />
               </svg>
-              <span className="text-zinc-200 font-medium">Кросс-командные проекты</span>
+              <span className="text-[#1d1d1f] font-medium">Кросс-командные проекты</span>
             </div>
-            <p className="text-zinc-500 text-sm leading-relaxed">Работайте между командами и отделами.</p>
+            <p className="text-[#6e6e73] text-sm leading-relaxed">Работайте между командами и отделами.</p>
           </div>
 
           {/* Milestones */}
           <div>
             <div className="flex items-center gap-2 mb-3">
-              <div className="w-4 h-4 rotate-45 bg-zinc-400" />
-              <span className="text-zinc-200 font-medium">Этапы</span>
+              <div className="w-4 h-4 rotate-45 bg-[#424245]" />
+              <span className="text-[#1d1d1f] font-medium">Этапы</span>
             </div>
-            <p className="text-zinc-500 text-sm leading-relaxed">Разбивайте проекты на конкретные фазы.</p>
+            <p className="text-[#6e6e73] text-sm leading-relaxed">Разбивайте проекты на конкретные фазы.</p>
           </div>
 
           {/* Progress insights */}
           <div>
             <div className="flex items-center gap-2 mb-3">
-              <svg className="w-5 h-5 text-zinc-400" viewBox="0 0 20 20" fill="currentColor">
+              <svg className="w-5 h-5 text-[#424245]" viewBox="0 0 20 20" fill="currentColor">
                 <rect x="2" y="10" width="3" height="8" rx="1" />
                 <rect x="7" y="6" width="3" height="12" rx="1" />
                 <rect x="12" y="8" width="3" height="10" rx="1" />
                 <rect x="17" y="4" width="3" height="14" rx="1" />
               </svg>
-              <span className="text-zinc-200 font-medium">Аналитика прогресса</span>
+              <span className="text-[#1d1d1f] font-medium">Аналитика прогресса</span>
             </div>
-            <p className="text-zinc-500 text-sm leading-relaxed">Отслеживайте объем, скорость и прогресс.</p>
+            <p className="text-[#6e6e73] text-sm leading-relaxed">Отслеживайте объем, скорость и прогресс.</p>
           </div>
         </div>
       </div>
